@@ -239,8 +239,8 @@ CWEB is  published  in Github  code is   VERSION 1
 and  it  will  work  only  in  windows.
 
 
-i)  ADOLLAR
-==============
+i)  ADOLLAR Programming Language
+===============================
 
 Adollar  (A$)  stands  for  Advanced  Business  Programming Language
 
@@ -260,7 +260,7 @@ and  it  will  work  only  in  windows.
 
 
 
-j)  CSLASH Programming Langauage
+**J)  CSLASH Programming Language**
 
 ==================================
 
@@ -287,7 +287,7 @@ and  it  will  work  only  in  windows.
 
 
 
-k)  JSLASH  Programming Language
+**k)  JSLASH  Programming Language**
 
 ==================================
 
@@ -303,7 +303,7 @@ And it is the Most Advanced P.L at year 2016.
 
 
 
-l)  JAVA1.0 and JDK1.0 Programming Language
+**l)  JAVA1.0 and JDK1.0 Programming Language**
 
 ==================================
 
