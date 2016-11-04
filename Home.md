@@ -390,7 +390,7 @@ and  further  it  can be  deployed  in  cloud  servers.
 
 
 
-r)  J2ee1.0 Programming  Langauage
+r)  J2ee1.0 Programming  Language
 ===================================
 
 J2EE1.0 is designed by wilmix jemin j at year 2016  in JDollar  P.L.
@@ -406,7 +406,7 @@ and  it  will  work  only  in  windows.
 
 
 
-s)  WSHARP  Programming Languages
+s)  WSHARP  Programming Language
 =====================================
 
 
