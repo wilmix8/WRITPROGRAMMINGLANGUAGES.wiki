@@ -423,6 +423,52 @@ and  it  will  work  only  in  windows.
 
 
 
+T)  J@  Programming  Language
+ ==============================
+
+J@ Programming Language  is invented in jdollar for MobileAPPS,walletapps by wilmix jemin j at nov 2016.
+
+J@ is  published  in Github  code is   VERSION 1 
+
+and  it  will  work  only  in  windows.
+
+
+
+U) RGX  Programming  Language
+===============================
+
+
+RGX is a Programming Language invented in JAS language... RGX is used in world wide like JAS. and it has most powerful Advanced Bussiness.
+
+RGX is  published  in Github  code is   VERSION 1 
+
+and  it  will  work  only  in  windows.
+
+
+
+V)  SRGX  SECTION  Programming Languages
+============================================
+
+SRGX Section is about CWEB(CDollar  Web for  remote  webpapplication), 
+
+CHWEB(otherwise  known  as  GDollar  web for  remote  webapplication) 
+
+
+which are invented in RGX P.L.
+
+ABBREVATION SRGX is
+
+S -> Standard
+
+R -> Remote webapplication G -> GRoup X -> Advanced
+
+
+SRGX section  P.L is  published  in Github  code is   VERSION 1 
+
+and  it  will  work  only  in  windows.
+
+
+
 
 
 Note:  Unix version  will  be  considered  as version  2  for   JDollar,CDollar  which  will
