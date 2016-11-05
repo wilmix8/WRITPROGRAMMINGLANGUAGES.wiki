@@ -1,9 +1,10 @@
 Welcome to the WRITPROGRAMMINGLANGUAGES wiki!
 ===============================================
+
 # WRITPROGRAMMINGLANGUAGES
 ===========================
 
-It  is  meant  for  WRIT  Section   Programming Languages  like  JDollar,  JAS,CDollar etc.
+It  is  meant  for  WRIT  Section   Programming Languages  like  JDollar,  JAS,etc.
 
 are   invented  by   wilmix  jemin  j ;  this  Project  is   completed  in  year  2016.
 
@@ -228,7 +229,7 @@ and  it  will  work  only  in  windows.
 h)  CWEB Section Programming Languages
 =====================================
 
-CWEB  consists  of  Programming Languages  like  C# ,ARROW#, WEB1.0, 
+CWEB (or  jitsection2 in google  code ) consists  of  Programming Languages  like  C# ,ARROW#, WEB1.0, 
 
 WEB2.0,WEB3.0, and  so -on 
 
@@ -379,9 +380,11 @@ and  it  will  work  only  in  windows.
 
 
 
-q)  JDollarSHARP Programming Language
+q)  JDollarSHARP Programming Language 
    ===================================
 JDollarsharp  is  invented  in  JDollar  and  here  we  use  JAVA runtime.
+
+JDollarsharp  is  part  of  JWEB  section.
 
 JDollarSHARP is  published  in Github  code is   VERSION 1 
 
@@ -396,6 +399,8 @@ r)  J2ee1.0 Programming  Langauage
 ===================================
 
 J2EE1.0 is designed by wilmix jemin j at year 2016  in JDollar  P.L.
+
+JDollarsharp  is  part  of  JWEB  section.
 
 J2EE1.0 is focused on cloud-computing with JAVA3.0 platform.
 
@@ -423,18 +428,19 @@ and  it  will  work  only  in  windows.
 
 
 
-T)  J@  Programming  Language
+T)  JAW  Programming  Language
  ==============================
 
-J@ Programming Language  is invented in jdollar for MobileAPPS,walletapps by wilmix jemin j at nov 2016.
+JAW Programming Language  is invented in jdollar for MobileAPPS,walletapps by wilmix jemin j at nov 2016.
 
-J@ is  published  in Github  code is   VERSION 1 
+JAW is  part of  JDollarPart3.
+JAW is  published  in Github  code is   VERSION 1 
 
 and  it  will  work  only  in  windows.
 
 
 
-U) RGX  Programming  Language
+u) RGX  Programming  Language
 ===============================
 
 
@@ -446,10 +452,10 @@ and  it  will  work  only  in  windows.
 
 
 
-V)  SRGX  SECTION  Programming Languages
+v)  SRGX  SECTION  Programming Languages
 ============================================
 
-SRGX Section is about CWEB(CDollar  Web for  remote  webpapplication), 
+SRGX (jittechsection1  in  google code) Section is about CWEB(CDollar  Web for  remote  webpapplication), 
 
 CHWEB(otherwise  known  as  GDollar  web for  remote  webapplication) 
 
@@ -471,6 +477,9 @@ and  it  will  work  only  in  windows.
 
 
 
+
+
+
 Note:  Unix version  will  be  considered  as version  2  for   JDollar,CDollar  which  will
 -----
 be  invented  later  in  year  2017.Only  Version 1 for  all  WRIT  Programming Langauages  is   published   in 
@@ -478,10 +487,11 @@ be  invented  later  in  year  2017.Only  Version 1 for  all  WRIT  Programming 
 github  and Googlecode. 
 
 
+Note:
+======
 
+JDollarSection is about Advanced Programming Languages like JDollar,J2ee2,J2ee3,JSAUCER, NJDOLLAR(JAS).
 
+jittechsection1 in google code is  otherwise  known   as  SRGX  section.
 
-
-
-
- 
+jitsection2 in google  code  is  otherwise  known  as  CWEB Section
