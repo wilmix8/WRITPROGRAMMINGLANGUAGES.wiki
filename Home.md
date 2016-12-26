@@ -116,6 +116,8 @@ It is invented by wilmix jemin j at CH$ and C/C++ Technology.
 and  later  modified  in  C#  and  CHDollar  language  again  in  year 2016.
 
 
+we can   easily   construct   Remoteserver  for   security  side  than  java.
+
 JDollar  P.L  consists  of   3  types  they  are
 
 
