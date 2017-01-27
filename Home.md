@@ -18,30 +18,7 @@ How  WRIT P.L and  framework  are   invented? How  many  years  took  place?
 
 
 
-A) CDollar Programming Language
-===============================
 
-CDollar  Project  took  many years  from  year  2004  to 2015  to   invent  CDollar language in  C/C++
-
-and  later the  source code is  modified   in  JAVA  and  C#  Language  and  it's  functionalities  are
-
-built  easily.
-
-CDollar  published  in Google  code is   VERSION 1 
-
-and  it  will  work  only  in  windows.
-
-
-Advantages:
-==========
-
-Great  expert   to  design  any   Datastructures.
-
-It  is also used  for  OS  Design.
-
-It  is  used  to contruct Form,bills  ,Reports. 
-
-Mostly  based  on  Java oops,  C/C++ OOPS, C#  Opps  ,  and  Advanced  OOps  concepts.  
 
 
 
@@ -49,13 +26,13 @@ B) GDollar  programming Language
 ===================================
 
 
-GDollar  Project  took  many years  from  year  2006  to 2015  to   invent GDollar language in  CDollar
+GDollar  Project  took  many years  from  year  2006  to 2015  to   invent GDollar language in  JAVA,C/C++.
 
 and  later the  source code is  modified   in    C#  Language  and  it's  functionalities  are
 
 built  easily.
 
-So  C#  is  the  Parent  language  for  GDollar. 
+So  C# ,java,C/C++ is  the  Parent  language  for  GDollar. 
 
 GDollar  published  in Google  code is   VERSION 1 and  more   brief  about  GDollar is  available  in  Github tutorials
 
