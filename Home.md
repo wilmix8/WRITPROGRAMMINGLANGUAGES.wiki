@@ -9,6 +9,13 @@ ALL  WRIT  P.L   is invented   by wilmix jemin j
 
 and  has  Experience  in various  technologies  like java ,C/c++, Dotnet.
 
+All  Writprogramminglanguage is  about  1 percentage complete 
+
+remaining  99%  Wilmix solomon  Writprogramminglanguage is  kept  
+
+secret   and  it  will   come  after  2020 is  said  to  be  real
+
+wilmix  solomon  programminglanguages.
 
 
 How  WRIT P.L and  framework  are   invented? How  many  years  took  place?
